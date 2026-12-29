@@ -4,7 +4,7 @@ import { SoundManager } from './audio.js';
 import { VictoryDanceController } from './dance.js';
 import { StreetWorld, LANE_X } from './world.js';
 
-const MODEL_PATH = './Meshy_AI_Bearded_Man_Rigged_20261229_animate.glb?v=2';
+const MODEL_PATH = './Meshy_AI_Bearded_Man_Rigged_20261229_animate.glb?v=3';
 const DANCE_CLIPS = ['FunnyDancing_02', 'Cherish_Pop_Dance', 'Denim_Pop_Dance', 'Cardio_Dance'];
 
 // Physics constants
