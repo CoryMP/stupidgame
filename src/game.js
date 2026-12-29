@@ -11,8 +11,7 @@ const DANCE_CLIPS = ['FunnyDancing_02', 'Cherish_Pop_Dance', 'Denim_Pop_Dance', 
 const GRAVITY = 34.0;
 const JUMP_VELOCITY = 12.8;
 const ROLL_DURATION = 0.65;
-const URL_PARAMS = new URLSearchParams(window.location.search);
-const LEVEL_LENGTH = URL_PARAMS.get('short') === '1' ? 42 : 420; // Single challenging-but-fair level!
+const LEVEL_LENGTH = 420; // Single challenging-but-fair level!
 
 // DOM elements
 const container = document.getElementById('game-container');
